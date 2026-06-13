@@ -1,0 +1,368 @@
+/* =================== STATIC PAGES SHARED STYLES =================== */
+.static-page .static-hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.static-badge {
+    display: inline-block;
+    color: var(--accent-gold);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    border: 1px solid rgba(201, 169, 110, 0.3);
+    border-radius: 30px;
+    background: rgba(201, 169, 110, 0.08);
+    margin-bottom: 16px;
+}
+
+.static-hero h1 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.static-hero p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.static-cta {
+    text-align: center;
+    padding: 60px 0 20px;
+}
+
+.static-cta h2 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+/* =================== ABOUT =================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.about-card {
+    padding: 36px;
+    text-align: center;
+}
+
+.about-card:hover {
+    transform: translateY(-4px);
+}
+
+.about-icon {
+    font-size: 2.2rem;
+    color: var(--accent-gold);
+    margin-bottom: 16px;
+}
+
+.about-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.about-story {
+    padding: 48px;
+    margin-bottom: 40px;
+}
+
+.about-story h2 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.timeline-item {
+    text-align: center;
+    position: relative;
+}
+
+.timeline-year {
+    display: inline-block;
+    background: var(--accent-gradient);
+    color: #1a1a2e;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.timeline-item h4 {
+    font-family: var(--font-heading);
+    margin-bottom: 6px;
+}
+
+.timeline-item p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* =================== CONTACT =================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    padding: 36px;
+}
+
+.contact-form h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    margin-bottom: 24px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-card {
+    padding: 24px;
+    text-align: center;
+}
+
+.contact-icon {
+    font-size: 1.5rem;
+    color: var(--accent-gold);
+    margin-bottom: 10px;
+}
+
+.contact-card h4 {
+    font-family: var(--font-heading);
+    margin-bottom: 8px;
+}
+
+.contact-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+}
+
+/* =================== FAQ =================== */
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    padding: 24px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.faq-item:hover {
+    border-color: var(--accent-gold);
+    transform: none;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.faq-question h3 {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.faq-toggle {
+    font-size: 1.4rem;
+    color: var(--accent-gold);
+    font-weight: 300;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    background: rgba(201, 169, 110, 0.1);
+}
+
+.faq-answer {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 0.9rem;
+}
+
+/* =================== POLICY PAGES =================== */
+.policy-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 48px;
+}
+
+.policy-content h2 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    margin: 32px 0 16px;
+}
+
+.policy-content h2:first-child {
+    margin-top: 0;
+}
+
+.policy-content p,
+.policy-content li {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.policy-content ul,
+.policy-content ol {
+    padding-left: 24px;
+    list-style: disc;
+    margin-bottom: 16px;
+}
+
+.policy-content ol {
+    list-style: decimal;
+}
+
+.policy-content a {
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.policy-highlights {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.policy-highlight {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-gold);
+}
+
+.policy-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 0.9rem;
+}
+
+.policy-table th,
+.policy-table td {
+    padding: 12px 16px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.policy-table th {
+    background: var(--bg-tertiary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.policy-table td {
+    color: var(--text-secondary);
+}
+
+/* =================== RESPONSIVE =================== */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-content {
+        padding: 28px;
+    }
+
+    .static-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .policy-highlights {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .static-page .static-hero {
+        margin-bottom: 40px;
+    }
+
+    .static-hero h1 {
+        font-size: 1.55rem;
+    }
+
+    .static-hero p {
+        font-size: 0.95rem;
+    }
+
+    .about-story,
+    .policy-content,
+    .contact-form {
+        padding: 22px 18px;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

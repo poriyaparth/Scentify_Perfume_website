@@ -1,0 +1,234 @@
+.auth-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 48px 40px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.auth-logo-shell {
+    width: 180px;
+    height: 74px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.auth-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transform: scale(2.28) translateY(-1px);
+    transform-origin: center;
+}
+
+.auth-header .brand-icon {
+    margin-bottom: 16px;
+}
+
+.auth-header h1 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.auth-header p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-form .form-group {
+    margin-bottom: 0;
+}
+
+.auth-submit {
+    width: 100%;
+    margin-top: 8px;
+    gap: 10px;
+}
+
+.auth-submit svg {
+    font-size: 1.1rem;
+}
+
+.auth-social-block {
+    margin-top: 18px;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-transform: lowercase;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(201, 169, 110, 0.22);
+}
+
+.google-signin-shell {
+    width: 100%;
+    min-height: 44px;
+    transition: opacity 0.2s ease;
+}
+
+.google-signin-shell.is-disabled {
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+.google-signin-button,
+.google-signin-button > div {
+    width: 100% !important;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.auth-switch a {
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+.auth-input-shell,
+.password-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.auth-input-icon {
+    position: absolute;
+    left: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-gold);
+    font-size: 1.1rem;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.auth-input-shell .form-control,
+.password-input-wrapper .form-control {
+    min-height: 58px;
+    padding-left: 52px;
+    border-radius: 18px;
+    background: var(--bg-secondary);
+    border: 1.5px solid rgba(201, 169, 110, 0.24);
+    box-shadow: 0 12px 35px rgba(201, 169, 110, 0.07);
+}
+
+.auth-input-shell .form-control::placeholder,
+.password-input-wrapper .form-control::placeholder {
+    color: color-mix(in srgb, var(--text-secondary) 82%, white 18%);
+}
+
+.password-toggle-btn {
+    position: absolute;
+    right: 18px;
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.password-toggle-btn:hover {
+    color: var(--accent-gold);
+}
+
+.password-input-wrapper .form-control {
+    padding-right: 52px !important;
+}
+
+/* Hide native Edge password reveal icon to prevent double overlap if Safari key icon doesn't trigger */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .auth-page {
+        padding: 16px;
+        align-items: flex-start;
+    }
+
+    .auth-card {
+        max-width: 100%;
+        padding: 32px 20px;
+        margin-top: 24px;
+    }
+
+    .auth-form {
+        gap: 16px;
+    }
+
+    .auth-social-block {
+        margin-top: 16px;
+    }
+
+    .auth-header {
+        margin-bottom: 28px;
+    }
+
+    .auth-header h1 {
+        font-size: 1.55rem;
+    }
+
+    .auth-logo-shell {
+        width: 156px;
+        height: 64px;
+    }
+
+    .auth-input-shell .form-control,
+    .password-input-wrapper .form-control {
+        min-height: 54px;
+        padding-left: 48px;
+        border-radius: 16px;
+    }
+
+    .auth-input-icon {
+        left: 16px;
+    }
+}
